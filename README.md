@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0344-reverse-string](https://github.com/rohit2212kr/LeetCode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/rohit2212kr/LeetCode/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rohit2212kr/LeetCode/tree/master/0844-backspace-string-compare) |
+| [0905-sort-array-by-parity](https://github.com/rohit2212kr/LeetCode/tree/master/0905-sort-array-by-parity) |
 ## Stack
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0735-asteroid-collision](https://github.com/rohit2212kr/LeetCode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rohit2212kr/LeetCode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/rohit2212kr/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
+| [0905-sort-array-by-parity](https://github.com/rohit2212kr/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0994-rotting-oranges](https://github.com/rohit2212kr/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/rohit2212kr/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/rohit2212kr/LeetCode/tree/master/1046-last-stone-weight) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0148-sort-list](https://github.com/rohit2212kr/LeetCode/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rohit2212kr/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0767-reorganize-string](https://github.com/rohit2212kr/LeetCode/tree/master/0767-reorganize-string) |
+| [0905-sort-array-by-parity](https://github.com/rohit2212kr/LeetCode/tree/master/0905-sort-array-by-parity) |
 ## Backtracking
 |  |
 | ------- |
