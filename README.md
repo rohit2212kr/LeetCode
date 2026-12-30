@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0994-rotting-oranges](https://github.com/rohit2212kr/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/rohit2212kr/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/rohit2212kr/LeetCode/tree/master/1046-last-stone-weight) |
+| [1095-find-in-mountain-array](https://github.com/rohit2212kr/LeetCode/tree/master/1095-find-in-mountain-array) |
 | [1254-number-of-closed-islands](https://github.com/rohit2212kr/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rohit2212kr/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/rohit2212kr/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/rohit2212kr/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/rohit2212kr/LeetCode/tree/master/0704-binary-search) |
+| [1095-find-in-mountain-array](https://github.com/rohit2212kr/LeetCode/tree/master/1095-find-in-mountain-array) |
 ## Linked List
 |  |
 | ------- |
@@ -489,4 +491,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rohit2212kr/LeetCode/tree/master/0014-longest-common-prefix) |
+## Interactive
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/rohit2212kr/LeetCode/tree/master/1095-find-in-mountain-array) |
+## Ternary Search
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/rohit2212kr/LeetCode/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
