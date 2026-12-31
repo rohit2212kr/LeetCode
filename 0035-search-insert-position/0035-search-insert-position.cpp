@@ -8,9 +8,8 @@ public:
             int k = (i+j)/2;
             if(nums[k] == target) return k;
             else if(nums[k]<target) i = k+1;
-            else j = k;
+            else j = k-1;
         }
-        if(nums[i]<target) return i+1;
-        else return i;
+        return i;
     }
 };
