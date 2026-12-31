@@ -4,7 +4,7 @@ public:
         int n = nums.size();
         int i = 0;
         int j = n-1;
-        while(i<j){
+        while(i<=j){
             int k = (i+j)/2;
             if(nums[k] == target) return k;
             else if(nums[k]<target) i = k+1;
